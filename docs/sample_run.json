@@ -1,0 +1,63 @@
+{
+  "run_id": "b82477896050",
+  "started_at": "2026-11-30T08:27:32Z",
+  "status": "success",
+  "sources": [
+    {
+      "file": "customers_crm.csv",
+      "format": "csv",
+      "rows_read": 412,
+      "sha256": "e24ba2c8619e79792e4c09d4465f84074c3a3eb03f674e535c91d8f993e2e92e"
+    },
+    {
+      "file": "customers_legacy.xml",
+      "format": "xml",
+      "rows_read": 309,
+      "sha256": "b346675f878fd78a948b80193901b6549a2e24602c20bb2b902391ec0b0f9e99"
+    },
+    {
+      "file": "customers_web.json",
+      "format": "json",
+      "rows_read": 309,
+      "sha256": "ee08d153f8285bda34195ae27632a0fa2863d26d0ddb6062936d7d1af7bc3142"
+    }
+  ],
+  "pii_detected_in_raw": {
+    "email": {
+      "email": 968,
+      "phone": 0
+    },
+    "phone": {
+      "email": 0,
+      "phone": 982
+    },
+    "notes": {
+      "email": 43,
+      "phone": 57
+    }
+  },
+  "counts": {
+    "rows_extracted": 1030,
+    "rows_rejected_validation": 100,
+    "rows_rejected_duplicate": 27,
+    "rows_rejected_total": 127,
+    "rows_clean": 903,
+    "phone_values_nulled": 31
+  },
+  "reject_reasons": {
+    "missing_full_name": 10,
+    "signup_date_out_of_range": 6,
+    "missing_email": 31,
+    "duplicate_customer_id": 27,
+    "invalid_email": 31,
+    "invalid_signup_date": 24
+  },
+  "mongo": {
+    "enabled": false
+  },
+  "outputs": {
+    "parquet": "data/output/customers_clean.parquet",
+    "rejected_csv": "data/output/rejected.csv"
+  },
+  "finished_at": "2026-11-30T08:27:32Z"
+}

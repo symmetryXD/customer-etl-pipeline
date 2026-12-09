@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.env
+# generated data and run artefacts (recreate with ./run_pipeline.sh --regen)
+data/raw/
+data/output/
+logs/
+.vscode
+.zed
